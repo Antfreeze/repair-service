@@ -1,0 +1,16 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: repair-service
+
+repair:
+  sla:
+    normal: 48h
+    urgent: 8h
+
+summary:
+  timeout: 2s
+  parts-url: http://localhost:8080/stubs/parts
+  delivery-url: http://localhost:8080/stubs/delivery
